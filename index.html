@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dt. Sabri Bulut - Diş Kliniği</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Yumuşak Kaydırma (Smooth Scroll) İçin CSS -->
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Canlı Arka Plan Ayarları */
+        body.live-background {
+            /* Diş Kliniği için rahatlatıcı renkler (Açık Mavi ve Su Yeşili tonları) */
+            background: linear-gradient(120deg, #f0f9ff, #e0f2fe, #f0f9ff, #ecfdf5, #f0f9ff);
+            background-size: 500% 500%;
+            animation: gradientMovement 20s ease infinite;
+        }
+
+        /* Renk Değişim Animasyonu (20 saniyede bir tur döner) */
+        @keyframes gradientMovement {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+    <!-- Font Awesome İkonları İçin CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="live-background">
+
+    <!-- Menü (Navbar) - sticky-top ile üstte sabit kalır -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#anasayfa">
+                <i class="fa-solid fa-tooth me-2"></i>Dt. Sabri Bulut
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#anasayfa">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hizmetler">Hizmetlerimiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#iletisim">İletişim</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik (Hero Section) -->
+    <div class="container mt-5 pt-4 mb-5" id="anasayfa">
+        <div class="row align-items-center">
+            
+            <!-- Sol Sütun: Yazılar ve Buton -->
+            <div class="col-md-7 mb-5 text-center text-md-start">
+                <h1 class="display-5 fw-bold mb-3">Gülüşünüz Önceliğimizdir</h1>
+                <p class="lead text-muted mb-4">Modern teknoloji ve uzman tecrübesiyle sağlıklı gülüşler tasarlıyoruz.</p>
+                <!-- Butona tıklandığında iletişim bölümüne kayar -->
+                <a href="#iletisim" class="btn btn-primary btn-lg px-4 me-md-2 shadow-sm">Hemen Randevu Al</a>
+            </div>
+
+            <!-- Sağ Sütun: Profil Kartı -->
+            <div class="col-md-5 d-flex justify-content-center">
+                <div class="card border-0 shadow-lg" style="width: 18rem; border-radius: 15px; overflow: hidden;">
+                    <img src="profil.jpg" class="card-img-top" alt="Dt. Sabri Bulut" style="object-fit: cover; height: 250px;">
+                    <div class="card-body text-center p-4">
+                        <h5 class="card-title fw-bold mb-1">Dt. Sabri Bulut</h5>
+                        <p class="card-text text-muted mb-3">Erciyes Üniversitesi</p>
+                        <!-- Modal Tetikleyici Buton -->
+                        <button type="button" class="btn btn-outline-dark w-100" data-bs-toggle="modal" data-bs-target="#ozgecmisModal">
+                            Özgeçmişi İncele
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Hizmetlerimiz Bölümü -->
+    <div class="container mt-5 pt-5 mb-5" id="hizmetler">
+        <h2 class="text-center fw-bold mb-5">Hizmetlerimiz</h2>
+        <div class="row g-4">
+            
+            <!-- Hizmet 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 bg-light">
+                    <div class="card-body text-center p-4">
+                        <h4 class="card-title fw-bold text-primary mb-3">İmplant</h4>
+                        <p class="card-text text-muted">Eksik dişlerinizin yerine doğal görünümlü, güvenilir ve kalıcı çözümler sunuyoruz.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hizmet 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 bg-light">
+                    <div class="card-body text-center p-4">
+                        <h4 class="card-title fw-bold text-primary mb-3">Diş Beyazlatma</h4>
+                        <p class="card-text text-muted">Daha parlak, estetik ve özgüvenli bir gülüş için profesyonel beyazlatma işlemleri.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hizmet 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 bg-light">
+                    <div class="card-body text-center p-4">
+                        <h4 class="card-title fw-bold text-primary mb-3">Ortodonti</h4>
+                        <p class="card-text text-muted">Çapraşık dişlerinizi modern yöntemler ve şeffaf plak tedavileriyle düzeltiyoruz.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Alt Bilgi (Footer) Alanı -->
+    <footer class="bg-dark text-white text-center py-5 mt-5" id="iletisim">
+        <div class="container">
+            <h5 class="mb-3 text-uppercase">İletişim</h5>
+            <p class="mb-1">
+                Randevu ve detaylı bilgi için bizi arayın:
+            <p class="mb-1">
+                Adres: Hamidiye, Behçet Arabi Cd., 63300 Haliliye/Şanlıurfa
+           </p>
+            </p>
+            <!-- Telefon Numarası Alanı (Numarayı Değiştirmeyi Unutma) -->
+            <p class="fs-3 fw-bold mb-4 mt-3">
+                <a href="tel:+905555555555" class="text-white text-decoration-none">0532 395 63 03</a>
+            </p>
+            <!-- Telif Hakkı (Copyright) -->
+            <p class="mb-0 text-secondary small">&copy; 2026 Dt. Sabri Bulut. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Özgeçmiş Modalı (Açılır Pencere) -->
+    <div class="modal fade" id="ozgecmisModal" tabindex="-1" aria-labelledby="ozgecmisModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="ozgecmisModalLabel">Özgeçmiş</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Eğitim:</strong> Erciyes Üniversitesi Diş Hekimliği Fakültesi</p>
+                    <p><strong>Uzmanlık Alanları:</strong> Estetik Diş Hekimliği, İmplantoloji, Ortodonti</p>
+                    <p class="text-muted small">Bu alana daha detaylı bir biyografi veya katıldığınız sertifika programlarını yazabilirsiniz.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle (Etkileşimler için) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
