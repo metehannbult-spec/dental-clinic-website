@@ -12,13 +12,13 @@ This project covers the visible, user-facing part of the site: the page layout, 
 - Styling and layout with CSS
 - Building responsive sections quickly with Bootstrap components
 
-There is no need to memorize everything — it is all about understanding the logic. It is challenging at the start, but with continuous practice it quickly becomes natural.
+There is no need to memorize everything - it is all about understanding the logic. It is challenging at the start, but with continuous practice it quickly becomes natural.
 
 ## Files
 
-- `index.html` – main page
-- `profil.jpg`, `unnamed.webp` – images used on the site
+- `index.html`: main page
+- `profil.jpg`, `unnamed.webp`: images used on the site
 
 ## Tech stack
 
-HTML · CSS · Bootstrap
+HTML, CSS, Bootstrap
